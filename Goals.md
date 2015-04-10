@@ -9,4 +9,8 @@ Organizer 1.0 is not just a workbook or daily planner. Apart from the usual work
 
 My personal goals in this project are:
 * Learn more about 
+  * C++
+  * SQLite
+* Get better at programming
+* Finish my university course
 
